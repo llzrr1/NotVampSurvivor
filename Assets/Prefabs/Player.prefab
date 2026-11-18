@@ -75,6 +75,96 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &2591563117590549081
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3166083399765126678}
+  - component: {fileID: 5731340725458726004}
+  m_Layer: 0
+  m_Name: Freeform Light 2D
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3166083399765126678
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2591563117590549081}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: -0.7071068, w: 0.7071068}
+  m_LocalPosition: {x: -0.02, y: 0.23, z: 0}
+  m_LocalScale: {x: 1, y: 0, z: 0}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5991272907842106086}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -90}
+--- !u!114 &5731340725458726004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2591563117590549081}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_ComponentVersion: 2
+  m_LightType: 3
+  m_BlendStyleIndex: 0
+  m_FalloffIntensity: 0.452
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 1.47
+  m_LightVolumeIntensity: 1
+  m_LightVolumeEnabled: 0
+  m_ApplyToSortingLayers: 00000000
+  m_LightCookieSprite: {fileID: 0}
+  m_DeprecatedPointLightCookieSprite: {fileID: 0}
+  m_LightOrder: 0
+  m_AlphaBlendOnOverlap: 0
+  m_OverlapOperation: 0
+  m_NormalMapDistance: 3
+  m_NormalMapQuality: 2
+  m_UseNormalMap: 0
+  m_ShadowsEnabled: 1
+  m_ShadowIntensity: 0.75
+  m_ShadowSoftness: 0.45
+  m_ShadowSoftnessFalloffIntensity: 0.448
+  m_ShadowVolumeIntensityEnabled: 0
+  m_ShadowVolumeIntensity: 0.75
+  m_LocalBounds:
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
+  m_PointLightInnerAngle: 48.44
+  m_PointLightOuterAngle: 114.19
+  m_PointLightInnerRadius: 0
+  m_PointLightOuterRadius: 5.152537
+  m_ShapeLightParametricSides: 5
+  m_ShapeLightParametricAngleOffset: 0
+  m_ShapeLightParametricRadius: 1
+  m_ShapeLightFalloffSize: 0.5
+  m_ShapeLightFalloffOffset: {x: 0, y: 0}
+  m_ShapePath:
+  - {x: -1.366528, y: 0.010967314, z: 0}
+  - {x: -1.1705244, y: -0.92514443, z: 0}
+  - {x: 0.120655715, y: -1.2810587, z: 0}
+  - {x: 1.7800565, y: -1.6710167, z: 0}
+  - {x: 2.9975824, y: -0.8922383, z: 0}
+  - {x: 3.2860508, y: -0.010968685, z: 0}
+  - {x: 2.822082, y: 0.7969425, z: 0}
+  - {x: 1.6155274, y: 1.7841258, z: 0}
+  - {x: 0.054842234, y: 1.5333395, z: 0}
+  - {x: -1.1376195, y: 1.1479416, z: 0}
 --- !u!1 &3062810815589264353
 GameObject:
   m_ObjectHideFlags: 0
@@ -407,7 +497,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
@@ -504,18 +594,19 @@ MonoBehaviour:
   useDeathAnimation: 1
   deathAnimationName: Death
   deathDelay: 1.2
-  gameOverUI: {fileID: 0}
-  pauseOnDeath: 1
   disableMovementOnDeath: 1
   disableAttackOnDeath: 1
   movement: {fileID: 0}
   meleeAutoAttack: {fileID: 0}
+  gameManager: {fileID: 0}
   enableDebugKeys: 1
   showDebugLogs: 1
   debugDamageKey: 25
-  debugDamageAmount: 1
+  minimumDebugDamage: 1
+  maximumDebugDamage: 3
   debugHealKey: 26
-  debugHealAmount: 1
+  minimumDebugHeal: 1
+  maximumDebugHeal: 3
 --- !u!114 &8667591997282453061
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -538,6 +629,7 @@ MonoBehaviour:
   enableDebugKeys: 1
   debugXpAmount: 1
   debugKey: 24
+  gameOverLevelText: {fileID: 0}
 --- !u!114 &3829824428525352384
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -561,6 +653,7 @@ MonoBehaviour:
   debugSpendAmount: 5
   addMoneyKey: 27
   spendMoneyKey: 28
+  gameOverMoneyText: {fileID: 0}
 --- !u!114 &8494038984796728227
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -582,6 +675,7 @@ MonoBehaviour:
   debugAddAmount: 1
   addKillKey: 16
   resetKillsKey: 36
+  gameOverKillsText: {fileID: 0}
 --- !u!114 &732276342429816324
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -594,29 +688,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ce77396f08876d34eaac4cf55d8ca39a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SingleMeleeAutoAttack
-  movement: {fileID: 1948031967530412625}
   slashPrefab: {fileID: 5884366361490614676, guid: 9ddeee9b8ffc7d24fb2b021be4ea7d20, type: 3}
-  weaponName: Sword
-  weaponLevel: 1
-  baseDamage: 5
-  damagePerLevel: 2
-  baseCooldown: 1
-  cooldownPerLevel: -0.1
-  slashDistance: 1.25
-  minAimMagnitude: 0.1
-  baseSlashScale: 1
-  scalePerLevel: 0.025
-  distancePerLevel: 0.025
-  useMouseAim: 1
-  lastAimDirection: {x: 1, y: 0}
-  autoAttackEnabled: 1
-  enableDebugKeys: 1
+  playerSpriteRenderer: {fileID: 5232989873491534599}
+  animator: {fileID: 0}
+  useAttackAnimation: 1
+  attackTriggerName: Attack
+  facingRight: 1
+  faceRightByDefault: 1
+  attacksEnabled: 1
+  damage: 5
+  cooldown: 1
+  slashOffsetX: 2
+  slashOffsetY: 0
+  flipSlashWhenFacingLeft: 1
   showDebugLogs: 1
-  fireOnceKey: 20
-  levelUpKey: 21
-  levelDownKey: 22
-  allowLevelDownInDebug: 1
-  debugCurrentCooldown: 0
+  attackTimer: 0
 --- !u!95 &6606969195739813279
 Animator:
   serializedVersion: 7
@@ -782,6 +868,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5991272907842106086}
   - component: {fileID: 5232989873491534599}
+  - component: {fileID: 2045055868448997101}
   m_Layer: 0
   m_Name: PlayerVisuals
   m_TagString: Untagged
@@ -801,7 +888,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 3166083399765126678}
   m_Father: {fileID: 2708514085674736062}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &5232989873491534599
@@ -824,12 +912,10 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: 494f25dce7f2e444396aa8d4b2fab08a, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -847,11 +933,10 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: 5865860453058725929, guid: 362d153d89666bd4bac4ec24c907bf3c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -862,3 +947,57 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &2045055868448997101
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8586652477184891566}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_ComponentVersion: 2
+  m_LightType: 1
+  m_BlendStyleIndex: 0
+  m_FalloffIntensity: 0.678
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 1.48
+  m_LightVolumeIntensity: 1
+  m_LightVolumeEnabled: 0
+  m_ApplyToSortingLayers: 00000000
+  m_LightCookieSprite: {fileID: 0}
+  m_DeprecatedPointLightCookieSprite: {fileID: 0}
+  m_LightOrder: 0
+  m_AlphaBlendOnOverlap: 0
+  m_OverlapOperation: 0
+  m_NormalMapDistance: 3
+  m_NormalMapQuality: 2
+  m_UseNormalMap: 0
+  m_ShadowsEnabled: 1
+  m_ShadowIntensity: 0.75
+  m_ShadowSoftness: 0.3
+  m_ShadowSoftnessFalloffIntensity: 0.5
+  m_ShadowVolumeIntensityEnabled: 0
+  m_ShadowVolumeIntensity: 0.75
+  m_LocalBounds:
+    m_Center: {x: 2.1043, y: 0.00069999695, z: 0}
+    m_Extent: {x: 2.7262998, y: 2.8291, z: 0}
+  m_PointLightInnerAngle: 218.44
+  m_PointLightOuterAngle: 218.44
+  m_PointLightInnerRadius: 0.75
+  m_PointLightOuterRadius: 2.2925441
+  m_ShapeLightParametricSides: 5
+  m_ShapeLightParametricAngleOffset: 0
+  m_ShapeLightParametricRadius: 1
+  m_ShapeLightFalloffSize: 0.83
+  m_ShapeLightFalloffOffset: {x: 0, y: 0}
+  m_ShapePath:
+  - {x: 0.23688936, y: -0.6313267, z: 0}
+  - {x: 4, y: -2, z: 0}
+  - {x: 3.7381742, y: -0.6495573, z: 0}
+  - {x: 3.7381742, y: 1.1525372, z: 0}
+  - {x: 4, y: 2, z: 0}
+  - {x: 0.20770538, y: 0.54377615, z: 0}
