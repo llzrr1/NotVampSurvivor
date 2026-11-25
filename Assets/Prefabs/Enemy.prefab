@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1441705586990141116}
   - component: {fileID: 6703422934471519277}
+  - component: {fileID: 3559986683569223689}
   m_Layer: 0
   m_Name: Enemy Visuals
   m_TagString: Untagged
@@ -75,8 +76,8 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
+  m_SortingOrder: 1
+  m_Sprite: {fileID: 6019453725058403666, guid: 496b3eb6cee59d443a2ae794966a9734, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -87,6 +88,67 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &3559986683569223689
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1220838741485322086}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_ShadowGroup: 0
+  m_Priority: 1
+  m_ComponentVersion: 5
+  m_HasRenderer: 1
+  m_UseRendererSilhouette: 1
+  m_CastsShadows: 1
+  m_SelfShadows: 0
+  m_AlphaCutoff: 0.1
+  m_ApplyToSortingLayers: 00000000
+  m_ShapePath:
+  - {x: -0.24120712, y: -0.9380686, z: 0}
+  - {x: -0.23846912, y: 0.35622716, z: 0}
+  - {x: -0.06563759, y: 0.3762834, z: 0}
+  - {x: -0.0621233, y: 0.43575, z: 0}
+  - {x: -0.18720245, y: 0.5641947, z: 0}
+  - {x: -0.18610859, y: 0.6812136, z: 0}
+  - {x: -0.09062958, y: 0.810519, z: 0}
+  - {x: 0.12015104, y: 0.81054044, z: 0}
+  - {x: 0.21891642, y: 0.682899, z: 0}
+  - {x: 0.21783495, y: 0.5026374, z: 0}
+  - {x: 0.09688282, y: 0.38613725, z: 0}
+  - {x: 0.24752712, y: 0.36495495, z: 0}
+  - {x: 0.2562685, y: -0.9338708, z: 0}
+  m_ShapePathHash: -1044416721
+  m_InstanceId: 0
+  m_ShadowShape2DComponent: {fileID: 0}
+  m_ShadowShape2DProvider:
+    rid: -2
+  m_ShadowCastingSource: 1
+  m_ShadowMesh:
+    m_Mesh: {fileID: 0}
+    m_LocalBounds:
+      m_Center: {x: 0.0075306892, y: -0.063764095, z: 0}
+      m_Extent: {x: 0.24873781, y: 0.87430453, z: 0}
+    m_EdgeProcessing: 1
+    m_TrimEdge: 0.1
+    m_FlipX: 0
+    m_FlipY: 0
+    m_InitialTrim: 0
+  m_CastingOption: 1
+  m_PreviousTrimEdge: 0.1
+  m_PreviousEdgeProcessing: 1
+  m_PreviousShadowCastingSource: 1
+  m_PreviousShadowShape2DSource: {fileID: 6703422934471519277}
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
 --- !u!1 &8207825158515281786
 GameObject:
   m_ObjectHideFlags: 0
@@ -96,7 +158,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2248978954845707533}
-  - component: {fileID: 3448121597785604173}
+  - component: {fileID: 3895835249870574471}
   - component: {fileID: 3642167476853647212}
   - component: {fileID: -1382355918685280040}
   - component: {fileID: 7028387964393524517}
@@ -126,8 +188,8 @@ Transform:
   - {fileID: 1441705586990141116}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!58 &3448121597785604173
-CircleCollider2D:
+--- !u!70 &3895835249870574471
+CapsuleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -160,8 +222,9 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Radius: 0.5
+  m_Offset: {x: 0.022626638, y: -0.0452528}
+  m_Size: {x: 0.5452533, y: 1.7797413}
+  m_Direction: 0
 --- !u!50 &3642167476853647212
 Rigidbody2D:
   serializedVersion: 5
