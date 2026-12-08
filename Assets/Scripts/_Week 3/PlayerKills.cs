@@ -124,7 +124,7 @@ public class PlayerKills : MonoBehaviour
         {
             // TODO: Display the player's total kills
             // on the Game Over screen.
-            gameOverKillsText.text = "Kills: " + currentKills;
+            gameOverKillsText.text = "Zombies Slain: " + currentKills;
 
         }
     }

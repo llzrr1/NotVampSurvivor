@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: f7752a7366141dc4eaa81fc9f87920d7
+guid: 51a2c83a7efda364f9d91fca8fbdc6a1
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1005754934474446521
-    second: New Static BG 1_0
+      213: -124885621484265764
+    second: Zombie head_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,12 +46,12 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -100,23 +100,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: New Static BG 1_0
+      name: Zombie head_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 768
-        height: 512
+        x: 26
+        y: 28
+        width: 13
+        height: 14
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9b61270c8c825fd00800000000000000
-      internalID: 1005754934474446521
+      spriteID: cde50ed5031544ef0800000000000000
+      internalID: -124885621484265764
       vertices: []
       indices: 
       edges: []
@@ -125,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 61eb61344155e1e46869ec5698b7e1fa
     internalID: 0
     vertices: []
     indices: 
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      New Static BG 1_0: 1005754934474446521
+      Zombie head_0: -124885621484265764
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

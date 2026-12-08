@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 828ea7e23da624c409cc7ff81240ef6d
+guid: b5b5eeefa09af3f49ad4af0863f21773
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -236183405622116406
-    second: New Static BG 2_0
+      213: -1839472057330191601
+    second: XP Background_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: New Static BG 2_0
+      name: XP Background_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 768
-        height: 512
+        width: 1920
+        height: 240
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: acf3d06a178e8bcf0800000000000000
-      internalID: -236183405622116406
+      spriteID: f03b398e8e1e876e0800000000000000
+      internalID: -1839472057330191601
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      New Static BG 2_0: -236183405622116406
+      XP Background_0: -1839472057330191601
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

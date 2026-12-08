@@ -1,10 +1,46 @@
 fileFormatVersion: 2
-guid: 023b2a437565a3e41893a294a771f66d
+guid: 6561b29477de4cd40bdb279a17bfea05
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8346568706010170684
-    second: Prac Tiles 2_0
+      213: 8250075372466933943
+    second: Cloak Death Main_0
+  - first:
+      213: 3041390658712648877
+    second: Cloak Death Main_1
+  - first:
+      213: -3520598558666309711
+    second: Cloak Death Main_2
+  - first:
+      213: 8815838610202166969
+    second: Cloak Death Main_3
+  - first:
+      213: -797933624484426089
+    second: Cloak Death Main_4
+  - first:
+      213: 5115285240734205696
+    second: Cloak Death Main_5
+  - first:
+      213: -3133223990882949595
+    second: Cloak Death Main_6
+  - first:
+      213: 7735401275649962117
+    second: Cloak Death Main_7
+  - first:
+      213: -8591297113938647239
+    second: Cloak Death Main_8
+  - first:
+      213: 1026617400186586890
+    second: Cloak Death Main_9
+  - first:
+      213: 1570539358605551478
+    second: Cloak Death Main_10
+  - first:
+      213: 4305913364461137023
+    second: Cloak Death Main_11
+  - first:
+      213: -1073638533707926772
+    second: Cloak Death Main_12
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +73,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +87,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 128
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -75,7 +111,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -96,56 +132,17 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: Android
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WindowsStoreApps
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Prac Tiles 2_0
+      name: Cloak Death Main_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 1872
-        width: 128
-        height: 128
+        y: 384
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -154,184 +151,140 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4ca3fd0ebf70b2c80800000000000000
-      internalID: -8346568706010170684
+      spriteID: 7b0171a27d72e7270800000000000000
+      internalID: 8250075372466933943
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Prac Tiles 2_1
-      rect:
-        serializedVersion: 2
-        x: 128
-        y: 1872
-        width: 128
-        height: 128
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 4fd4fb9daf7854b4687ff57507be82e2
-      internalID: 926631920
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Prac Tiles 2_2
-      rect:
-        serializedVersion: 2
-        x: 256
-        y: 1872
-        width: 128
-        height: 128
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 67c15fc88743c714dadfc70a5a5c182a
-      internalID: -713970654
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Prac Tiles 2_3
+      name: Cloak Death Main_1
       rect:
         serializedVersion: 2
         x: 0
-        y: 1744
-        width: 128
-        height: 128
+        y: 320
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 7f7a619929b003b428dc6cbac4a299b7
-      internalID: -1014348329
+      spriteID: dac32cba0b0353a20800000000000000
+      internalID: 3041390658712648877
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Prac Tiles 2_4
-      rect:
-        serializedVersion: 2
-        x: 128
-        y: 1744
-        width: 128
-        height: 128
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 6bf1b5f1cf3fc2340b7382be75a21682
-      internalID: 175476533
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Prac Tiles 2_5
-      rect:
-        serializedVersion: 2
-        x: 256
-        y: 1744
-        width: 128
-        height: 128
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: aa78526adb1a0a046a531089ead7c4ae
-      internalID: -2086916321
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Prac Tiles 2_6
+      name: Cloak Death Main_2
       rect:
         serializedVersion: 2
         x: 0
-        y: 1616
-        width: 128
-        height: 128
+        y: 256
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 639ddff05c049da44a4369f2befedd00
-      internalID: -969577420
+      spriteID: 1bf31f98342542fc0800000000000000
+      internalID: -3520598558666309711
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Prac Tiles 2_7
+      name: Cloak Death Main_3
       rect:
         serializedVersion: 2
-        x: 128
-        y: 1616
-        width: 128
-        height: 128
+        x: 0
+        y: 192
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: f09927ee4a1fb1c4fb88c19ffd8028ea
-      internalID: 2131513195
+      spriteID: 9b60646f186285a70800000000000000
+      internalID: 8815838610202166969
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Prac Tiles 2_8
+      name: Cloak Death Main_4
       rect:
         serializedVersion: 2
-        x: 256
-        y: 1616
-        width: 128
-        height: 128
+        x: 0
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 55304603eb27fde4583f8465ab22f98e
-      internalID: -1111601452
+      spriteID: 79e044e989b2de4f0800000000000000
+      internalID: -797933624484426089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloak Death Main_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007c2c213d42df640800000000000000
+      internalID: 5115285240734205696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cloak Death Main_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526a0bd716d8484d0800000000000000
+      internalID: -3133223990882949595
       vertices: []
       indices: 
       edges: []
@@ -340,7 +293,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 12ed99f1564da534fa99899d0ba75593
+    spriteID: 6cd2c2d358a550e40b53efe34c57c940
     internalID: 0
     vertices: []
     indices: 
@@ -350,15 +303,13 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Prac Tiles 2_0: -8346568706010170684
-      Prac Tiles 2_1: 926631920
-      Prac Tiles 2_2: -713970654
-      Prac Tiles 2_3: -1014348329
-      Prac Tiles 2_4: 175476533
-      Prac Tiles 2_5: -2086916321
-      Prac Tiles 2_6: -969577420
-      Prac Tiles 2_7: 2131513195
-      Prac Tiles 2_8: -1111601452
+      Cloak Death Main_0: 8250075372466933943
+      Cloak Death Main_1: 3041390658712648877
+      Cloak Death Main_2: -3520598558666309711
+      Cloak Death Main_3: 8815838610202166969
+      Cloak Death Main_4: -797933624484426089
+      Cloak Death Main_5: 5115285240734205696
+      Cloak Death Main_6: -3133223990882949595
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

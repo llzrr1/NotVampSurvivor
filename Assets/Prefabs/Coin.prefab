@@ -70,8 +70,8 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.011997849, y: 0.00719887}
-  m_Radius: 0.27443668
+  m_Offset: {x: 0.05, y: -0.75}
+  m_Radius: 0.3
 --- !u!114 &4649552386885517000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -96,7 +96,7 @@ Animator:
   m_GameObject: {fileID: 5612716690806517058}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 484496f187e009947ac8dbc05bb14182, type: 2}
+  m_Controller: {fileID: 9100000, guid: 8db74a8015f24894d844a8ff539da982, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -151,8 +151,8 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_Sprite: {fileID: 4935300281850221962, guid: 767d921604e09014a85ea43935bc1474, type: 3}
+  m_SortingOrder: -1
+  m_Sprite: {fileID: -891922568483354762, guid: 4124e6f72ddfa954bb784f51128c1c99, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

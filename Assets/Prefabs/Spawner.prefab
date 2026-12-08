@@ -192,7 +192,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.797
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -200,10 +200,10 @@ AudioSource:
   SpatializePostEffects: 0
   Priority: 128
   DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
+  MinDistance: 0.1
+  MaxDistance: 8
   Pan2D: 0
-  rolloffMode: 0
+  rolloffMode: 1
   BypassEffects: 0
   BypassListenerEffects: 0
   BypassReverbZones: 0
@@ -236,7 +236,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -251,7 +251,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
+      value: 0.25
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -391,7 +391,7 @@ MonoBehaviour:
   idleAnimationName: Idle
   spawnParticlePrefab: {fileID: 2691316122932064202, guid: 5d4a0bb52a7c591418163a84030a753f, type: 3}
   spawnParticleLifetime: 2
-  spawnSound: {fileID: 8300000, guid: c60db35fce018ae42b3c2c904abb0472, type: 3}
+  spawnSound: {fileID: 8300000, guid: 6a1c8142630a315479c2a3a9a8c9e98a, type: 3}
   audioSource: {fileID: 7460203533906936313}
   gameManager: {fileID: 0}
   spawningEnabled: 1
@@ -428,7 +428,7 @@ MonoBehaviour:
   coinSpreadRadius: 0.5
   spriteRenderer: {fileID: 0}
   useHitFlash: 1
-  hitFlashColor: {r: 0, g: 0.15852594, b: 1, a: 1}
+  hitFlashColor: {r: 0.9622642, g: 0.3100543, b: 0.25872195, a: 1}
   flashDuration: 0.1
   audioSource: {fileID: 3460540181480415754}
   hitSound: {fileID: 0}

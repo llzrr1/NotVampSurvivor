@@ -277,10 +277,7 @@ public class EnemyHealth : MonoBehaviour
 
         // TODO: Check that playerMoney is not null.
         // If it exists, call AddMoney and give it moneyReward.
-        if (playerMoney != null)
-        {
-            playerMoney.AddMoney(moneyReward);
-        }
+        
 
 
         // TODO: Check that playerKills is not null.
